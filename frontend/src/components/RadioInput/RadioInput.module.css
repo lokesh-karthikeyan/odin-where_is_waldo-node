@@ -1,0 +1,9 @@
+.label {
+  display: inline-flex;
+  gap: 0.5em;
+  cursor: pointer;
+}
+
+label input {
+  cursor: pointer;
+}
