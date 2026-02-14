@@ -1,0 +1,44 @@
+.homeScreen {
+  padding-block: 2em;
+}
+
+.themeContainer {
+  display: flex;
+  padding-block: 2em;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: var(--bg-color);
+  max-width: 800px;
+  border: solid 2px var(--border-color);
+  margin: 15rem auto;
+  border-radius: 0.5em;
+}
+
+.themeContainer h3 {
+  width: 100%;
+  border-bottom: solid 1px var(--border-color);
+  padding-bottom: 1em;
+}
+
+.formRow {
+  display: flex;
+  gap: 2em;
+  padding-block: 1em;
+}
+
+.form button {
+  background: var(--bg-color-lite);
+  padding: 1em 2em;
+  border: none;
+  outline: none;
+  color: var(--fg-color);
+  margin-top: 2em;
+  border-radius: 0.5em;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+}
