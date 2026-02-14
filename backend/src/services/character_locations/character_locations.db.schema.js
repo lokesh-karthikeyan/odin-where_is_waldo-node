@@ -1,6 +1,6 @@
-import { pgTable, serial, integer } from "drizzle-orm/pg-core";
-import themes from "../themes/themes.db.schema";
-import characters from "../characters/characters.db.schema";
+import { pgTable, serial, integer, real } from "drizzle-orm/pg-core";
+import themes from "../themes/themes.db.schema.js";
+import characters from "../characters/characters.db.schema.js";
 
 const characterLocations = pgTable('character_locations', {
   id: serial('id').primaryKey(),
@@ -8,8 +8,8 @@ const characterLocations = pgTable('character_locations', {
     .references(() => themes.id),
   characterId: integer('character_id').notNull()
     .references(() => characters.id),
-  x: integer('x').notNull(),
-  y: integer('y').notNull(),
+  x: real('x').notNull(),
+  y: real('y').notNull(),
 });
 
 export default characterLocations;
