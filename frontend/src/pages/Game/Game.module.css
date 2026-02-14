@@ -1,0 +1,47 @@
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.gameContainer {
+  background: var(--bg-color);
+  padding: 2em;
+  border-radius: 0.8em;
+}
+
+.firstRow {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  width: 100%;
+  align-items: center;
+}
+
+.toast {
+  position: fixed;
+  top: 1em;
+  right: 3em;
+  padding: 0.5em 1em;
+  border: 3px solid var(--border-color);
+  border-radius: 0.5em;
+  font-weight: bold;
+  transition: opacity 0.3s ease;
+  color: var(--bg-color);
+
+  h4 {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+.toast.success {
+  background: mediumseagreen;
+}
+
+.toast.failure {
+  background: salmon;
+}
+
+.toast.error {
+  background: blanchedalmond;
+}
