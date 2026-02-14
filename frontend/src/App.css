@@ -1,0 +1,40 @@
+:root {
+  --bg-color: #3A3153;
+  --bg-color-lite: #5F43B2;
+  --fg-color: #FEFDFD;
+  --border-color: #B1AEBB;
+  --shadow-color: #010101;
+
+  --fs-s: 0.875rem;
+  --fs-l: 1.5rem;
+  --fs-xl: 1.8rem;
+  --fsl-xxl: 2rem;
+
+  --system-ui:
+    system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+@font-face {
+  font-family: 'Playwrite-NZ';
+  src: url('./assets/fonts/PlaywriteNZBasic-Regular.woff2') format('woff2'),
+  url('./assets/fonts/PlaywriteNZBasic-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
+html, body { height: 100%; }
+
+body {
+  font-family: 'Playwrite-NZ', var(--system-ui);
+  background: var(--bg-color-lite);
+  color: var(--fg-color);
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  text-align: center;
+}
+
+#root, #root main {
+  height: 100%;
+}
