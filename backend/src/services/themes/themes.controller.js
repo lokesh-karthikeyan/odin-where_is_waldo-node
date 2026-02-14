@@ -1,6 +1,7 @@
 import { eq } from "drizzle-orm";
 import themes from "./themes.db.schema.js";
 import characters from "../characters/characters.db.schema.js";
+import { encryptPayload } from "../../utils/token.js";
 
 const controller = {
   async getTheme(request, reply) {
@@ -20,7 +21,10 @@ const controller = {
 
     const allCharacters = await this.db.select().from(characters);
 
-    return reply.send({ theme: themeResult[0], characters: allCharacters });
+    const startTime = Date.now();
+    const token = encryptPayload({ startTime, duration: 0 });
+
+    return reply.send({ theme: themeResult[0], characters: allCharacters, token });
   }
 }
 
